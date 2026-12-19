@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Nako vs 竞品 · 钨钢 ¥/克对比",
-    "asOf": "2026-12-18",
-    "updatedAt": "2026-12-18T14:24:23+08:00",
+    "asOf": "2026-12-19",
+    "updatedAt": "2026-12-19T14:02:34+08:00",
     "fx": 6.75,
     "ozToG": 28.3495,
     "maxPieceG": 14.2,
@@ -30,21 +30,22 @@
           "https://www.tacklewarehouse.com/Flat_Out_Tungsten_Frontloader_Punch_Weight/descpage-FFR.html",
           "https://www.tacklewarehouse.com/Fitzgerald_Fishing_Tungsten_Flippin_Weights/descpage-FFTFW.html",
           "https://www.tacklewarehouse.com/Gamakatsu_G-Shield_Tungsten_Punch_Weights_1pk/descpage-GTPW.html",
-          "https://www.tacklewarehouse.com/Red_One_Systems_Miller_Tungsten_Punchin_Shots_Weights/descpage-PS.html",
           "https://www.tacklewarehouse.com/Red_One_System_Miller_Tungsten_Power_Punch_Shot_Weight/descpage-MPPS.html",
-          "https://www.tacklewarehouse.com/TMO_Tungsten_Flipping_Weights/descpage-TMOTF.html",
-          "https://www.tacklewarehouse.com/TMO_Tungsten_Punching_Weights/descpage-TMOTP.html",
+          "https://www.tacklewarehouse.com/Red_One_Systems_Miller_Tungsten_Punchin_Shots_Weights/descpage-PS.html",
           "https://www.tacklewarehouse.com/WOO_Tungsten_Flipping_Weights/descpage-WTFW.html",
+          "https://www.tacklewarehouse.com/TMO_Tungsten_Punching_Weights/descpage-TMOTP.html",
           "https://www.tacklewarehouse.com/WOO_Tungsten_Never_Chip_Flipping_Weights/descpage-WTNC.html",
-          "https://www.tacklewarehouse.com/Dobyns_Champion_XP_Full_Grip_Casting_Rods/descpage-DNF.html",
+          "https://www.tacklewarehouse.com/WOO_Tungsten_Never_Chip_Flipping_Weights_Mixer_Pack_/descpage-WTNCM.html",
+          "https://www.tacklewarehouse.com/Bubba_Small_Shears/descpage-BBSM.html",
           "https://www.tacklewarehouse.com/Mustad_Tungsten_TitanX_Worm_Weights/descpage-MTXT.html",
+          "https://www.tacklewarehouse.com/Nako_Tungsten_Worm_Weights_5pk/descpage-NWW.html",
           "https://www.tacklewarehouse.com/Omega_Tungsten_Flip_Weights/descpage-OTF.html",
           "https://www.tacklewarehouse.com/Strike_King_Tour_Grade_Tungsten_Weights/descpage-SKTGT.html"
         ]
       },
       "notes": []
     },
-    "validatedAt": "2026-12-18T14:24:23+08:00",
+    "validatedAt": "2026-12-19T14:02:34+08:00",
     "validation": {
       "rounds": 5,
       "methodCount": 5,
@@ -73,7 +74,7 @@
       "minAgree": 2,
       "disagreements": 0,
       "needsReview": 0,
-      "published": 145,
+      "published": 147,
       "excluded": 0,
       "alternateFetches": 43,
       "method": "multi-method consensus (≥2 of 5 distinct methods)"
@@ -127,18 +128,6 @@
       "unitCny": 6.74,
       "yg": 3.802,
       "url": "https://epicbaitsfishing.com/products/tungsten-worm-weight"
-    },
-    {
-      "brand": "Epic Baits",
-      "channel": "TW",
-      "cat": "Worm",
-      "size": "1/16 oz",
-      "g": 1.772,
-      "qty": 5,
-      "packUsd": 5.59,
-      "unitCny": 7.55,
-      "yg": 4.259,
-      "url": "https://www.tacklewarehouse.com/Epic_Baits_Tungsten_Worm_Weights/descpage-EBTW.html"
     },
     {
       "brand": "Departure",
@@ -297,6 +286,18 @@
       "url": "https://www.tacklewarehouse.com/Arsenal_Fishing_Flipping_Weight_Black_Out_Tungsten/descpage-AFBOF.html"
     },
     {
+      "brand": "1st Contact",
+      "channel": "TW",
+      "cat": "Flipping",
+      "size": "1/8 oz",
+      "g": 3.544,
+      "qty": 4,
+      "packUsd": 5.24,
+      "unitCny": 8.84,
+      "yg": 2.495,
+      "url": "https://www.tacklewarehouse.com/1st_Contact_Tungsten_Flipping_Weights/descpage-FCTFW.html"
+    },
+    {
       "brand": "Denali",
       "channel": "TW",
       "cat": "Flipping",
@@ -331,18 +332,6 @@
       "unitCny": 11.12,
       "yg": 3.138,
       "url": "https://epicbaitsfishing.com/products/tungsten-worm-weight"
-    },
-    {
-      "brand": "1st Contact",
-      "channel": "TW",
-      "cat": "Flipping",
-      "size": "1/8 oz",
-      "g": 3.544,
-      "qty": 4,
-      "packUsd": 6.99,
-      "unitCny": 11.8,
-      "yg": 3.329,
-      "url": "https://www.tacklewarehouse.com/1st_Contact_Tungsten_Flipping_Weights/descpage-FCTFW.html"
     },
     {
       "brand": "Eagle Claw",
@@ -513,6 +502,18 @@
       "url": "https://www.tacklewarehouse.com/TMO_Tungsten_Worm_Weights/descpage-TMOTW.html"
     },
     {
+      "brand": "TMO",
+      "channel": "TW",
+      "cat": "Flipping",
+      "size": "1/8 oz",
+      "g": 3.544,
+      "qty": 4,
+      "packUsd": 13.49,
+      "unitCny": 22.76,
+      "yg": 6.424,
+      "url": "https://www.tacklewarehouse.com/TMO_Tungsten_Flipping_Weights/descpage-TMOTF.html"
+    },
+    {
       "brand": "Fitzgerald",
       "channel": "TW",
       "cat": "Worm",
@@ -549,6 +550,18 @@
       "url": "https://www.tacklewarehouse.com/Gamakatsu_G-Shield_Tungsten_Worm_Weights/descpage-GTWM.html"
     },
     {
+      "brand": "1st Contact",
+      "channel": "TW",
+      "cat": "Flipping",
+      "size": "3/16 oz",
+      "g": 5.316,
+      "qty": 4,
+      "packUsd": 6.74,
+      "unitCny": 11.37,
+      "yg": 2.14,
+      "url": "https://www.tacklewarehouse.com/1st_Contact_Tungsten_Flipping_Weights/descpage-FCTFW.html"
+    },
+    {
       "brand": "Eagle Claw",
       "channel": "TW",
       "cat": "Worm",
@@ -559,18 +572,6 @@
       "unitCny": 13.48,
       "yg": 2.537,
       "url": "https://www.tacklewarehouse.com/Eagle_Claw_Lazer_Sharp_Tungsten_Worm_Weight/descpage-ECLTGW.html"
-    },
-    {
-      "brand": "1st Contact",
-      "channel": "TW",
-      "cat": "Flipping",
-      "size": "3/16 oz",
-      "g": 5.316,
-      "qty": 4,
-      "packUsd": 8.99,
-      "unitCny": 15.17,
-      "yg": 2.854,
-      "url": "https://www.tacklewarehouse.com/1st_Contact_Tungsten_Flipping_Weights/descpage-FCTFW.html"
     },
     {
       "brand": "Epic Baits",
@@ -727,6 +728,18 @@
       "unitCny": 27.83,
       "yg": 5.235,
       "url": "https://www.tacklewarehouse.com/TMO_Tungsten_Worm_Weights/descpage-TMOTW.html"
+    },
+    {
+      "brand": "TMO",
+      "channel": "TW",
+      "cat": "Flipping",
+      "size": "3/16 oz",
+      "g": 5.316,
+      "qty": 4,
+      "packUsd": 16.49,
+      "unitCny": 27.83,
+      "yg": 5.235,
+      "url": "https://www.tacklewarehouse.com/TMO_Tungsten_Flipping_Weights/descpage-TMOTF.html"
     },
     {
       "brand": "Gamakatsu",
@@ -957,6 +970,18 @@
       "url": "https://www.tacklewarehouse.com/TMO_Tungsten_Worm_Weights/descpage-TMOTW.html"
     },
     {
+      "brand": "TMO",
+      "channel": "TW",
+      "cat": "Flipping",
+      "size": "1/4 oz",
+      "g": 7.087,
+      "qty": 3,
+      "packUsd": 15.49,
+      "unitCny": 34.85,
+      "yg": 4.918,
+      "url": "https://www.tacklewarehouse.com/TMO_Tungsten_Flipping_Weights/descpage-TMOTF.html"
+    },
+    {
       "brand": "Queen Tackle",
       "channel": "TW",
       "cat": "Worm",
@@ -991,18 +1016,6 @@
       "unitCny": 42.73,
       "yg": 6.029,
       "url": "https://www.tacklewarehouse.com/Fitzgerald_Fishing_Tungsten_Worm_Weights/descpage-FFTWW.html"
-    },
-    {
-      "brand": "WOO! Never Chip",
-      "channel": "TW",
-      "cat": "Flipping",
-      "size": "1/4 oz",
-      "g": 7.087,
-      "qty": 2,
-      "packUsd": 14.49,
-      "unitCny": 48.9,
-      "yg": 6.9,
-      "url": "https://www.tacklewarehouse.com/WOO_Tungsten_Never_Chip_Flipping_Weights_Mixer_Pack_/descpage-WTNCM.html"
     },
     {
       "brand": "Epic Baits",
@@ -1185,6 +1198,18 @@
       "url": "https://www.tacklewarehouse.com/1st_Contact_Tungsten_Worm_Weights/descpage-FCTW.html"
     },
     {
+      "brand": "1st Contact",
+      "channel": "TW",
+      "cat": "Flipping",
+      "size": "3/8 oz",
+      "g": 10.631,
+      "qty": 3,
+      "packUsd": 9.74,
+      "unitCny": 21.92,
+      "yg": 2.061,
+      "url": "https://www.tacklewarehouse.com/1st_Contact_Tungsten_Flipping_Weights/descpage-FCTFW.html"
+    },
+    {
       "brand": "Bullet Weights",
       "channel": "TW",
       "cat": "Worm",
@@ -1243,18 +1268,6 @@
       "unitCny": 26.98,
       "yg": 2.538,
       "url": "https://www.tacklewarehouse.com/Eagle_Claw_Lazer_Sharp_Tungsten_Worm_Weight/descpage-ECLTGW.html"
-    },
-    {
-      "brand": "1st Contact",
-      "channel": "TW",
-      "cat": "Flipping",
-      "size": "3/8 oz",
-      "g": 10.631,
-      "qty": 3,
-      "packUsd": 12.99,
-      "unitCny": 29.23,
-      "yg": 2.749,
-      "url": "https://www.tacklewarehouse.com/1st_Contact_Tungsten_Flipping_Weights/descpage-FCTFW.html"
     },
     {
       "brand": "Epic Baits",
@@ -1389,18 +1402,6 @@
       "url": "https://www.tacklewarehouse.com/Elite_Tungsten_Worm_Weights/descpage-ELTUNWM.html"
     },
     {
-      "brand": "WOO! Never Chip",
-      "channel": "TW",
-      "cat": "Flipping",
-      "size": "3/8 oz",
-      "g": 10.631,
-      "qty": 2,
-      "packUsd": 12.39,
-      "unitCny": 41.82,
-      "yg": 3.933,
-      "url": "https://www.tacklewarehouse.com/WOO_Tungsten_Never_Chip_Flipping_Weights_Mixer_Pack_/descpage-WTNCM.html"
-    },
-    {
       "brand": "Gamakatsu",
       "channel": "TW",
       "cat": "Worm",
@@ -1461,6 +1462,18 @@
       "url": "https://www.tacklewarehouse.com/TMO_Tungsten_Worm_Weights/descpage-TMOTW.html"
     },
     {
+      "brand": "TMO",
+      "channel": "TW",
+      "cat": "Flipping",
+      "size": "3/8 oz",
+      "g": 10.631,
+      "qty": 3,
+      "packUsd": 21.99,
+      "unitCny": 49.48,
+      "yg": 4.654,
+      "url": "https://www.tacklewarehouse.com/TMO_Tungsten_Flipping_Weights/descpage-TMOTF.html"
+    },
+    {
       "brand": "Fitzgerald",
       "channel": "TW",
       "cat": "Worm",
@@ -1495,6 +1508,18 @@
       "unitCny": 26.97,
       "yg": 1.902,
       "url": "https://www.tacklewarehouse.com/Denali_Kovert_Tungsten_Flipping_Weights/descpage-DENTFW.html"
+    },
+    {
+      "brand": "1st Contact",
+      "channel": "TW",
+      "cat": "Flipping",
+      "size": "1/2 oz",
+      "g": 14.175,
+      "qty": 2,
+      "packUsd": 8.24,
+      "unitCny": 27.81,
+      "yg": 1.962,
+      "url": "https://www.tacklewarehouse.com/1st_Contact_Tungsten_Flipping_Weights/descpage-FCTFW.html"
     },
     {
       "brand": "Googan Baits",
@@ -1555,18 +1580,6 @@
       "unitCny": 33.72,
       "yg": 2.379,
       "url": "https://www.tacklewarehouse.com/Eagle_Claw_Lazer_Sharp_Tungsten_Worm_Weight/descpage-ECLTGW.html"
-    },
-    {
-      "brand": "1st Contact",
-      "channel": "TW",
-      "cat": "Flipping",
-      "size": "1/2 oz",
-      "g": 14.175,
-      "qty": 2,
-      "packUsd": 10.99,
-      "unitCny": 37.09,
-      "yg": 2.617,
-      "url": "https://www.tacklewarehouse.com/1st_Contact_Tungsten_Flipping_Weights/descpage-FCTFW.html"
     },
     {
       "brand": "1st Contact",
@@ -1807,6 +1820,18 @@
       "unitCny": 65.78,
       "yg": 4.641,
       "url": "https://www.tacklewarehouse.com/TMO_Tungsten_Worm_Weights/descpage-TMOTW.html"
+    },
+    {
+      "brand": "TMO",
+      "channel": "TW",
+      "cat": "Flipping",
+      "size": "1/2 oz",
+      "g": 14.175,
+      "qty": 2,
+      "packUsd": 19.49,
+      "unitCny": 65.78,
+      "yg": 4.641,
+      "url": "https://www.tacklewarehouse.com/TMO_Tungsten_Flipping_Weights/descpage-TMOTF.html"
     },
     {
       "brand": "Fitzgerald",
@@ -2063,6 +2088,18 @@
       "note": "缺货（未计入有货比价）"
     },
     {
+      "brand": "Epic Baits",
+      "channel": "TW",
+      "cat": "Worm",
+      "size": "1/16 oz",
+      "qty": 5,
+      "packUsd": 5.59,
+      "color": "Black",
+      "title": "Epic Baits Tungsten Worm Weights Black 5pk 1/16",
+      "url": "https://www.tacklewarehouse.com/Epic_Baits_Tungsten_Worm_Weights/descpage-EBTW.html",
+      "note": "缺货（未计入有货比价）"
+    },
+    {
       "brand": "VMC",
       "channel": "TW",
       "cat": "Worm",
@@ -2084,6 +2121,18 @@
       "color": "Matte Black",
       "title": "Ark No-Insert Flipping Weight Matte Black 1/2oz 2pk",
       "url": "https://www.tacklewarehouse.com/Ark_No_Chip_No-Insert_Tungsten_Flipping_Weights_/descpage-ATUIF.html",
+      "note": "缺货（未计入有货比价）"
+    },
+    {
+      "brand": "Bullet Weights",
+      "channel": "TW",
+      "cat": "Flipping",
+      "size": "1/4 oz",
+      "qty": 3,
+      "packUsd": 7.99,
+      "color": "Black",
+      "title": "Bullet Tungsten Flipping Weights Black 1/4oz 3pk",
+      "url": "https://www.tacklewarehouse.com/Bullet_Weights_Tactical_Tungsten_Flipping_Weights/descpage-BWCT.html",
       "note": "缺货（未计入有货比价）"
     },
     {
@@ -2120,18 +2169,6 @@
       "color": "Black Out",
       "title": "Arsenal Fishing Flip Weight Black Out 1/2oz 2pk",
       "url": "https://www.tacklewarehouse.com/Arsenal_Fishing_Flipping_Weight_Black_Out_Tungsten/descpage-AFBOF.html",
-      "note": "缺货（未计入有货比价）"
-    },
-    {
-      "brand": "Bullet Weights",
-      "channel": "TW",
-      "cat": "Flipping",
-      "size": "1/4 oz",
-      "qty": 3,
-      "packUsd": 7.99,
-      "color": "Black",
-      "title": "Bullet Tungsten Flipping Weights Black 1/4oz 3pk",
-      "url": "https://www.tacklewarehouse.com/Bullet_Weights_Tactical_Tungsten_Flipping_Weights/descpage-BWCT.html",
       "note": "缺货（未计入有货比价）"
     },
     {
@@ -2186,11 +2223,11 @@
       "brand": "WOO! Never Chip",
       "channel": "TW",
       "cat": "Flipping",
-      "size": "1/2 oz",
-      "qty": 2,
-      "packUsd": 6.49,
+      "size": "1/4 oz",
+      "qty": 3,
+      "packUsd": 5.49,
       "color": "Black",
-      "title": "Motion Fishing Tungsten Flip Weight Black 1/2 2pk",
+      "title": "Motion Fishing Tungsten Flip Weight Black 1/4 3pk",
       "url": "https://www.tacklewarehouse.com/Motion_Fishing_Never_Chip_Tungsten_Flipping_Weights/descpage-MNCW.html",
       "note": "缺货（未计入有货比价）"
     },
@@ -2198,12 +2235,24 @@
       "brand": "WOO! Never Chip",
       "channel": "TW",
       "cat": "Flipping",
-      "size": "3/16 oz",
+      "size": "3/8 oz",
       "qty": 3,
-      "packUsd": 14.79,
-      "color": "",
-      "title": "WOO! Tungsten Flipping Wts Mixer Pack 3/16 1/4 & 5/16",
-      "url": "https://www.tacklewarehouse.com/WOO_Tungsten_Never_Chip_Flipping_Weights_Mixer_Pack_/descpage-WTNCM.html",
+      "packUsd": 6.99,
+      "color": "Black",
+      "title": "Motion Fishing Tungsten Flip Weight Black 3/8 3pk",
+      "url": "https://www.tacklewarehouse.com/Motion_Fishing_Never_Chip_Tungsten_Flipping_Weights/descpage-MNCW.html",
+      "note": "缺货（未计入有货比价）"
+    },
+    {
+      "brand": "WOO! Never Chip",
+      "channel": "TW",
+      "cat": "Flipping",
+      "size": "1/2 oz",
+      "qty": 2,
+      "packUsd": 6.49,
+      "color": "Black",
+      "title": "Motion Fishing Tungsten Flip Weight Black 1/2 2pk",
+      "url": "https://www.tacklewarehouse.com/Motion_Fishing_Never_Chip_Tungsten_Flipping_Weights/descpage-MNCW.html",
       "note": "缺货（未计入有货比价）"
     }
   ],
@@ -2231,6 +2280,21 @@
       "min": 1.664,
       "med": 1.903,
       "max": 2.141,
+      "tier": "更便宜"
+    },
+    {
+      "brand": "1st Contact",
+      "n": 6,
+      "sizes": "1/8 · 3/16 · 3/8 · 1/2 (4)",
+      "sizeList": [
+        "1/8 oz",
+        "3/16 oz",
+        "3/8 oz",
+        "1/2 oz"
+      ],
+      "min": 1.962,
+      "med": 2.101,
+      "max": 2.676,
       "tier": "更便宜"
     },
     {
@@ -2278,21 +2342,6 @@
       "tier": "更便宜"
     },
     {
-      "brand": "1st Contact",
-      "n": 6,
-      "sizes": "1/8 · 3/16 · 3/8 · 1/2 (4)",
-      "sizeList": [
-        "1/8 oz",
-        "3/16 oz",
-        "3/8 oz",
-        "1/2 oz"
-      ],
-      "min": 2.061,
-      "med": 2.713,
-      "max": 3.329,
-      "tier": "更便宜"
-    },
-    {
       "brand": "Xzone",
       "n": 3,
       "sizes": "1/4 · 1/2 (2)",
@@ -2307,7 +2356,7 @@
     },
     {
       "brand": "Epic Baits",
-      "n": 22,
+      "n": 21,
       "sizes": "1/16 · 1/8 · 3/16 · 1/4 · 5/16 · 3/8 · 1/2 (7)",
       "sizeList": [
         "1/16 oz",
@@ -2320,7 +2369,7 @@
       ],
       "min": 2.834,
       "med": 3.448,
-      "max": 4.259,
+      "max": 3.802,
       "tier": "更便宜"
     },
     {
@@ -2407,7 +2456,7 @@
     },
     {
       "brand": "WOO! Never Chip",
-      "n": 9,
+      "n": 7,
       "sizes": "1/16 · 1/8 · 3/16 · 1/4 · 5/16 · 3/8 · 1/2 (7)",
       "sizeList": [
         "1/16 oz",
@@ -2467,7 +2516,7 @@
     },
     {
       "brand": "TMO",
-      "n": 5,
+      "n": 10,
       "sizes": "1/8 · 3/16 · 1/4 · 3/8 · 1/2 (5)",
       "sizeList": [
         "1/8 oz",
