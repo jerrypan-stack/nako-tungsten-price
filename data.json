@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Nako vs 竞品 · 钨钢 ¥/克对比",
-    "asOf": "2026-12-29",
-    "updatedAt": "2026-12-29T16:00:47+08:00",
+    "asOf": "2026-12-30",
+    "updatedAt": "2026-12-30T15:47:32+08:00",
     "fx": 6.75,
     "ozToG": 28.3495,
     "maxPieceG": 14.2,
@@ -21,7 +21,7 @@
         "discounttackle.com": 36,
         "reactiontackle.com": 56,
         "wootungsten.com": 7,
-        "tacklewarehouse.com": 165
+        "tacklewarehouse.com": 166
       },
       "fail": {
         "tacklewarehouse.com_pages": [
@@ -47,7 +47,7 @@
       },
       "notes": []
     },
-    "validatedAt": "2026-12-29T16:00:47+08:00",
+    "validatedAt": "2026-12-30T15:47:32+08:00",
     "validation": {
       "rounds": 5,
       "methodCount": 5,
@@ -76,9 +76,9 @@
       "minAgree": 2,
       "disagreements": 0,
       "needsReview": 0,
-      "published": 141,
+      "published": 143,
       "excluded": 0,
-      "alternateFetches": 42,
+      "alternateFetches": 41,
       "method": "multi-method consensus (≥2 of 5 distinct methods)"
     }
   },
@@ -382,6 +382,18 @@
       "unitCny": 14.5,
       "yg": 4.091,
       "url": "https://www.tacklewarehouse.com/Flat_Out_Tungsten_Flipping_Weights/descpage-FLO.html"
+    },
+    {
+      "brand": "Xzone",
+      "channel": "TW",
+      "cat": "Worm",
+      "size": "1/8 oz",
+      "g": 3.544,
+      "qty": 4,
+      "packUsd": 8.99,
+      "unitCny": 15.17,
+      "yg": 4.281,
+      "url": "https://www.tacklewarehouse.com/Xzone_Tungsten_Worm_Weights/descpage-XRTW.html"
     },
     {
       "brand": "Nako",
@@ -830,6 +842,18 @@
     {
       "brand": "Xzone",
       "channel": "TW",
+      "cat": "Worm",
+      "size": "1/4 oz",
+      "g": 7.087,
+      "qty": 3,
+      "packUsd": 10.99,
+      "unitCny": 24.73,
+      "yg": 3.489,
+      "url": "https://www.tacklewarehouse.com/Xzone_Tungsten_Worm_Weights/descpage-XRTW.html"
+    },
+    {
+      "brand": "Xzone",
+      "channel": "TW",
       "cat": "Flipping",
       "size": "1/4 oz",
       "g": 7.087,
@@ -1104,18 +1128,6 @@
       "url": "https://reactiontackle.com/products/reaction-tackle-tungsten-worm-weights-bullet-shaped-sinkers"
     },
     {
-      "brand": "Hawg Tech",
-      "channel": "TW",
-      "cat": "Worm",
-      "size": "5/16 oz",
-      "g": 8.859,
-      "qty": 3,
-      "packUsd": 15.0,
-      "unitCny": 33.75,
-      "yg": 3.81,
-      "url": "https://www.tacklewarehouse.com/Hawg_Tech_Tungsten_Worm_Weights_3pk/descpage-HTWW.html"
-    },
-    {
       "brand": "Fitzgerald",
       "channel": "TW",
       "cat": "Worm",
@@ -1224,18 +1236,6 @@
       "url": "https://www.tacklewarehouse.com/Nako_Tungsten_Flipping_Weights/descpage-NTFW.html"
     },
     {
-      "brand": "Eagle Claw",
-      "channel": "TW",
-      "cat": "Worm",
-      "size": "3/8 oz",
-      "g": 10.631,
-      "qty": 3,
-      "packUsd": 11.99,
-      "unitCny": 26.98,
-      "yg": 2.538,
-      "url": "https://www.tacklewarehouse.com/Eagle_Claw_Lazer_Sharp_Tungsten_Worm_Weight/descpage-ECLTGW.html"
-    },
-    {
       "brand": "Epic Baits",
       "channel": "官网",
       "cat": "Worm",
@@ -1342,6 +1342,30 @@
       "unitCny": 36.88,
       "yg": 3.469,
       "url": "https://www.tacklewarehouse.com/Flat_Out_Tungsten_Screw_In_Weights/descpage-FSI.html"
+    },
+    {
+      "brand": "Xzone",
+      "channel": "TW",
+      "cat": "Worm",
+      "size": "3/8 oz",
+      "g": 10.631,
+      "qty": 2,
+      "packUsd": 10.99,
+      "unitCny": 37.09,
+      "yg": 3.489,
+      "url": "https://www.tacklewarehouse.com/Xzone_Tungsten_Worm_Weights/descpage-XRTW.html"
+    },
+    {
+      "brand": "Xzone",
+      "channel": "TW",
+      "cat": "Flipping",
+      "size": "3/8 oz",
+      "g": 10.631,
+      "qty": 2,
+      "packUsd": 10.99,
+      "unitCny": 37.09,
+      "yg": 3.489,
+      "url": "https://www.tacklewarehouse.com/Xzone_Tungsten_Flipping_Weights/descpage-XRTF.html"
     },
     {
       "brand": "WOO! Never Chip",
@@ -1934,27 +1958,15 @@
       "note": "缺货（未计入有货比价）"
     },
     {
-      "brand": "Xzone",
+      "brand": "Eagle Claw",
       "channel": "TW",
       "cat": "Worm",
-      "size": "1/8 oz",
-      "qty": 4,
-      "packUsd": 8.99,
-      "color": "Black",
-      "title": "Xzone Tungsten Worm Weight Black 1/8 4pk",
-      "url": "https://www.tacklewarehouse.com/Xzone_Tungsten_Worm_Weights/descpage-XRTW.html",
-      "note": "缺货（未计入有货比价）"
-    },
-    {
-      "brand": "Xzone",
-      "channel": "TW",
-      "cat": "Worm",
-      "size": "1/4 oz",
+      "size": "3/8 oz",
       "qty": 3,
-      "packUsd": 10.99,
+      "packUsd": 11.99,
       "color": "Black",
-      "title": "Xzone Tungsten Worm Weight Black 1/4 3pk",
-      "url": "https://www.tacklewarehouse.com/Xzone_Tungsten_Worm_Weights/descpage-XRTW.html",
+      "title": "EC Lazer Sharp Tungsten Worm Weight Black 3/8oz",
+      "url": "https://www.tacklewarehouse.com/Eagle_Claw_Lazer_Sharp_Tungsten_Worm_Weight/descpage-ECLTGW.html",
       "note": "缺货（未计入有货比价）"
     },
     {
@@ -2042,6 +2054,18 @@
       "note": "缺货（未计入有货比价）"
     },
     {
+      "brand": "Hawg Tech",
+      "channel": "TW",
+      "cat": "Worm",
+      "size": "5/16 oz",
+      "qty": 3,
+      "packUsd": 15.0,
+      "color": "",
+      "title": "Hawg Tech Tungsten Worm Weights 5/16oz 3pk",
+      "url": "https://www.tacklewarehouse.com/Hawg_Tech_Tungsten_Worm_Weights_3pk/descpage-HTWW.html",
+      "note": "缺货（未计入有货比价）"
+    },
+    {
       "brand": "Ark No Chip No-Insert",
       "channel": "TW",
       "cat": "Flipping",
@@ -2051,6 +2075,18 @@
       "color": "Matte Black",
       "title": "Ark No-Insert Flipping Weight Matte Black 1/2oz 2pk",
       "url": "https://www.tacklewarehouse.com/Ark_No_Chip_No-Insert_Tungsten_Flipping_Weights_/descpage-ATUIF.html",
+      "note": "缺货（未计入有货比价）"
+    },
+    {
+      "brand": "Bullet Weights",
+      "channel": "TW",
+      "cat": "Flipping",
+      "size": "1/4 oz",
+      "qty": 3,
+      "packUsd": 7.99,
+      "color": "Black",
+      "title": "Bullet Tungsten Flipping Weights Black 1/4oz 3pk",
+      "url": "https://www.tacklewarehouse.com/Bullet_Weights_Tactical_Tungsten_Flipping_Weights/descpage-BWCT.html",
       "note": "缺货（未计入有货比价）"
     },
     {
@@ -2123,18 +2159,6 @@
       "color": "Black",
       "title": "Elite Tungsten Flippin' Weights Black 1/2 2pk",
       "url": "https://www.tacklewarehouse.com/Elite_Tungsten_Flippin_Weights/descpage-ELTNGFL.html",
-      "note": "缺货（未计入有货比价）"
-    },
-    {
-      "brand": "Bullet Weights",
-      "channel": "TW",
-      "cat": "Flipping",
-      "size": "1/4 oz",
-      "qty": 3,
-      "packUsd": 7.99,
-      "color": "Black",
-      "title": "Bullet Tungsten Flipping Weights Black 1/4oz 3pk",
-      "url": "https://www.tacklewarehouse.com/Bullet_Weights_Tactical_Tungsten_Flipping_Weights/descpage-BWCT.html",
       "note": "缺货（未计入有货比价）"
     },
     {
@@ -2257,31 +2281,17 @@
     },
     {
       "brand": "Eagle Claw",
-      "n": 5,
-      "sizes": "1/8 · 3/16 · 1/4 · 3/8 · 1/2 (5)",
+      "n": 4,
+      "sizes": "1/8 · 3/16 · 1/4 · 1/2 (4)",
       "sizeList": [
         "1/8 oz",
         "3/16 oz",
         "1/4 oz",
-        "3/8 oz",
         "1/2 oz"
       ],
       "min": 2.379,
       "med": 2.537,
       "max": 3.329,
-      "tier": "更便宜"
-    },
-    {
-      "brand": "Xzone",
-      "n": 3,
-      "sizes": "1/4 · 1/2 (2)",
-      "sizeList": [
-        "1/4 oz",
-        "1/2 oz"
-      ],
-      "min": 3.331,
-      "med": 3.331,
-      "max": 3.489,
       "tier": "更便宜"
     },
     {
@@ -2321,6 +2331,21 @@
       "tier": "更便宜"
     },
     {
+      "brand": "Xzone",
+      "n": 7,
+      "sizes": "1/8 · 1/4 · 3/8 · 1/2 (4)",
+      "sizeList": [
+        "1/8 oz",
+        "1/4 oz",
+        "3/8 oz",
+        "1/2 oz"
+      ],
+      "min": 3.331,
+      "med": 3.489,
+      "max": 4.281,
+      "tier": "更便宜"
+    },
+    {
       "brand": "Nako",
       "n": 34,
       "sizes": "1/32 · 3/64 · 1/16 · 3/32 · 1/8 · 3/16 · 1/4 · 5/16 · 3/8 · 1/2 (10)",
@@ -2352,18 +2377,6 @@
       "min": 3.807,
       "med": 3.807,
       "max": 3.807,
-      "tier": "差不多"
-    },
-    {
-      "brand": "Hawg Tech",
-      "n": 1,
-      "sizes": "5/16 (1)",
-      "sizeList": [
-        "5/16 oz"
-      ],
-      "min": 3.81,
-      "med": 3.81,
-      "max": 3.81,
       "tier": "差不多"
     },
     {
